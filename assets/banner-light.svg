@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Tran Nhu Hung - Aspiring Data Engineer, Cloud and Backend Systems">
+  <defs>
+    <clipPath id="frame-clip-light">
+      <rect x="1" y="1" width="1198" height="298" rx="14" ry="14" />
+    </clipPath>
+    <pattern id="grid-light" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#0F172A" stroke-opacity="0.045" stroke-width="1" />
+    </pattern>
+    <marker id="arrow-teal-light" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 8 5 L 1 8 z" fill="#0F766E" />
+    </marker>
+    <marker id="arrow-slate-light" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 8 5 L 1 8 z" fill="#64748B" />
+    </marker>
+  </defs>
+
+  <g clip-path="url(#frame-clip-light)">
+    <!-- Canvas -->
+    <rect x="0" y="0" width="1200" height="300" fill="#F8FAFC" />
+    <rect x="0" y="0" width="1200" height="300" fill="url(#grid-light)" />
+
+    <!-- Subtle vertical divider -->
+    <line x1="650" y1="36" x2="650" y2="264" stroke="#0F172A" stroke-opacity="0.1" stroke-width="1" />
+
+    <!-- Left column: Engineering Identity -->
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif">
+      <!-- Availability dot + location -->
+      <circle cx="62" cy="70" r="4" fill="#16A34A" />
+      <text x="76" y="74" fill="#475569" font-size="13" font-weight="500" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace">
+        Open to Data Engineering Internships · Ho Chi Minh City
+      </text>
+
+      <!-- Name -->
+      <text x="58" y="138" fill="#0F172A" font-size="44" font-weight="600" letter-spacing="-0.9">
+        Tran Nhu Hung
+      </text>
+
+      <!-- Role subtitle -->
+      <text x="60" y="176" fill="#334155" font-size="18" font-weight="400">
+        Aspiring Data Engineer · Cloud &amp; Backend Systems
+      </text>
+
+      <!-- Academic context -->
+      <text x="60" y="210" fill="#64748B" font-size="14" font-weight="400">
+        B.Sc. Information Technology (K24) · HCMUTE
+      </text>
+
+      <!-- Core stack hairline strip -->
+      <line x1="60" y1="234" x2="570" y2="234" stroke="#0F172A" stroke-opacity="0.1" stroke-width="1" />
+      <text x="60" y="258" fill="#0F766E" font-size="13" font-weight="600" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace">
+        Python · SQL · Java · AWS (SQS · Lambda · RDS · S3) · FastAPI
+      </text>
+    </g>
+
+    <!-- Right column: Event-Driven Data Pipeline Schematic -->
+    <g font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace">
+      <text x="692" y="64" fill="#334155" font-size="12" font-weight="600">
+        EVENT-DRIVEN PIPELINE · AWS REFERENCE
+      </text>
+
+      <!-- Connectors -->
+      <line x1="876" y1="118" x2="944" y2="118" stroke="#0F766E" stroke-width="1.25" marker-end="url(#arrow-teal-light)" />
+      <text x="893" y="110" fill="#334155" font-size="10.5" font-weight="500">async</text>
+
+      <path d="M 1042 152 L 1042 174 L 784 174 L 784 192" fill="none" stroke="#475569" stroke-width="1.25" marker-end="url(#arrow-slate-light)" />
+      <text x="886" y="168" fill="#334155" font-size="10.5" font-weight="500">trigger event</text>
+
+      <line x1="876" y1="228" x2="944" y2="228" stroke="#0F766E" stroke-width="1.25" marker-end="url(#arrow-teal-light)" />
+      <text x="892" y="220" fill="#334155" font-size="10.5" font-weight="500">sha256</text>
+
+      <!-- Node 1: INGEST -->
+      <rect x="692" y="84" width="184" height="68" rx="8" fill="#FFFFFF" stroke="#0F766E" stroke-opacity="0.75" stroke-width="1.25" />
+      <circle cx="710" cy="105" r="3" fill="#0F766E" />
+      <text x="720" y="109" fill="#0F766E" font-size="11" font-weight="600">01 · INGEST</text>
+      <text x="708" y="133" fill="#0F172A" font-size="13" font-weight="500">FastAPI · Beanstalk</text>
+
+      <!-- Node 2: QUEUE -->
+      <rect x="950" y="84" width="184" height="68" rx="8" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" />
+      <circle cx="968" cy="105" r="3" fill="#334155" />
+      <text x="978" y="109" fill="#334155" font-size="11" font-weight="600">02 · DECOUPLE</text>
+      <text x="966" y="133" fill="#0F172A" font-size="13" font-weight="500">Amazon SQS</text>
+
+      <!-- Node 3: PROCESS -->
+      <rect x="692" y="194" width="184" height="68" rx="8" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" />
+      <circle cx="710" cy="215" r="3" fill="#334155" />
+      <text x="720" y="219" fill="#334155" font-size="11" font-weight="600">03 · VERIFY</text>
+      <text x="708" y="243" fill="#0F172A" font-size="13" font-weight="500">AWS Lambda</text>
+
+      <!-- Node 4: STORE -->
+      <rect x="950" y="194" width="184" height="68" rx="8" fill="#FFFFFF" stroke="#0F766E" stroke-opacity="0.75" stroke-width="1.25" />
+      <circle cx="968" cy="215" r="3" fill="#0F766E" />
+      <text x="978" y="219" fill="#0F766E" font-size="11" font-weight="600">04 · STORE</text>
+      <text x="966" y="243" fill="#0F172A" font-size="13" font-weight="500">RDS MySQL · S3</text>
+    </g>
+  </g>
+
+  <!-- Crisp outer hairline frame -->
+  <rect x="1" y="1" width="1198" height="298" rx="14" ry="14" fill="none" stroke="#CBD5E1" stroke-width="1" />
+</svg>
