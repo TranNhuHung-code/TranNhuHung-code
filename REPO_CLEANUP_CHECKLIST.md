@@ -25,7 +25,7 @@ Vào `https://github.com/TranNhuHung-code` -> bấm **Edit profile**:
 - **Name:** `Tran Nhu Hung`
 - **Bio:** `Aspiring Data Engineer · Cloud & Backend Systems | HCMUTE IT K24 | Python · SQL · Java · AWS`
 - **Location:** `Ho Chi Minh City, Vietnam`
-- **Website:** *(Điền link Portfolio sau khi deploy lên Vercel hoặc tên miền `.id.vn`)*
+- **Website:** `https://trannhuhung-portfolio.vercel.app` *(hoặc đổi sang tên miền `.id.vn` sau nếu bạn gắn thêm)*
 - **Email (Public):** `hungnhu3103.work@gmail.com` *(hoặc bật hiển thị email work trong Settings -> Emails)*
 
 ---
