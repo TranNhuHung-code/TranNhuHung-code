@@ -20,11 +20,11 @@
   <a href="https://linkedin.com/in/YOUR-HANDLE">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=FFFFFF&labelColor=0F141B" alt="LinkedIn" />
   </a>
-  <a href="https://YOUR-DOMAIN.id.vn/resume.pdf">
+  <a href="https://https://trannhuhung-portfolio.vercel.app/resume.pdf">
     <img src="https://img.shields.io/badge/Resume-PDF-1E293B?style=flat-square&logo=readthedocs&logoColor=2DD4BF&labelColor=0F141B" alt="Resume PDF" />
   </a>
   -->
-  <img src="https://trannhuhung-portfolio.vercel.app&label=Profile%20Views&color=0F766E&style=flat-square" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=TranNhuHung-code&label=Profile%20Views&color=0F766E&style=flat-square" alt="Profile Views" />
 </div>
 
 <br />
