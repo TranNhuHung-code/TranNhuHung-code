@@ -24,7 +24,7 @@
     <img src="https://img.shields.io/badge/Resume-PDF-1E293B?style=flat-square&logo=readthedocs&logoColor=2DD4BF&labelColor=0F141B" alt="Resume PDF" />
   </a>
   -->
-  <img src="https://komarev.com/ghpvc/?username=TranNhuHung-code&label=Profile%20Views&color=0F766E&style=flat-square" alt="Profile Views" />
+  <img src="https://trannhuhung-portfolio.vercel.app&label=Profile%20Views&color=0F766E&style=flat-square" alt="Profile Views" />
 </div>
 
 <br />
