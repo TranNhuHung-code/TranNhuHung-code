@@ -1,262 +1,198 @@
-<svg width="900" height="220" viewBox="0 0 900 220" role="img" xmlns="http://www.w3.org/2000/svg" aria-label="Trần Như Hưng — Aspiring Data Engineer, Cloud &amp; Backend Systems">
+<svg width="900" height="210" viewBox="0 0 900 210" role="img" xmlns="http://www.w3.org/2000/svg" aria-label="Trần Như Hưng — Aspiring Data Engineer, Cloud &amp; Backend Systems">
   <title>Trần Như Hưng — Aspiring Data Engineer · Cloud &amp; Backend Systems</title>
   <defs>
-    <!-- Blueprint engineering grid + micro intersection dots -->
-    <pattern id="bpGrid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="rgba(15, 118, 110, 0.065)" stroke-width="1" />
-      <circle cx="0.8" cy="0.8" r="0.9" fill="rgba(15, 23, 42, 0.12)" />
-    </pattern>
-
-    <!-- Dual subtle blueprint ambient fields -->
-    <radialGradient id="ambientTeal" cx="46%" cy="38%" r="54%">
-      <stop offset="0%" stop-color="#0F766E" stop-opacity="0.09" />
+    <!-- Soft radial depth glow centered behind typography -->
+    <radialGradient id="observatoryGlow" cx="50%" cy="44%" r="56%">
+      <stop offset="0%" stop-color="#0F766E" stop-opacity="0.075" />
       <stop offset="100%" stop-color="#0F766E" stop-opacity="0" />
     </radialGradient>
-    <radialGradient id="ambientAmber" cx="76%" cy="82%" r="36%">
-      <stop offset="0%" stop-color="#B45309" stop-opacity="0.05" />
-      <stop offset="100%" stop-color="#B45309" stop-opacity="0" />
-    </radialGradient>
 
-    <linearGradient id="ruleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+    <!-- Gliding luminous telemetry pulse gradient along divider -->
+    <linearGradient id="pulseBeam" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#0F766E" stop-opacity="0" />
-      <stop offset="14%" stop-color="#0F766E" stop-opacity="1" />
-      <stop offset="50%" stop-color="#0F766E" stop-opacity="0.95" />
-      <stop offset="86%" stop-color="#B45309" stop-opacity="0.85" />
-      <stop offset="100%" stop-color="#B45309" stop-opacity="0" />
-    </linearGradient>
-
-    <linearGradient id="guideGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#0F766E" stop-opacity="0" />
-      <stop offset="20%" stop-color="#0F766E" stop-opacity="1" />
-      <stop offset="80%" stop-color="#0F766E" stop-opacity="1" />
+      <stop offset="50%" stop-color="#0F766E" stop-opacity="1" />
       <stop offset="100%" stop-color="#0F766E" stop-opacity="0" />
     </linearGradient>
-
-    <marker id="busArrow" viewBox="0 0 8 8" refX="6.5" refY="4" markerWidth="5" markerHeight="5" orient="auto">
-      <path d="M 1 1.5 L 6.5 4 L 1 6.5 z" fill="#0F766E" opacity="0.7" />
-    </marker>
 
     <clipPath id="cardClip">
-      <rect x="0" y="0" width="900" height="220" rx="12" />
+      <rect x="0" y="0" width="900" height="210" rx="10" />
+    </clipPath>
+
+    <clipPath id="railClip">
+      <rect x="246.1" y="109.0" width="407.8" height="6" />
     </clipPath>
   </defs>
 
   <g clip-path="url(#cardClip)">
-    <!-- Canvas -->
-    <rect width="900" height="220" fill="#F4F7FA" />
-    <rect width="900" height="220" fill="url(#bpGrid)" />
-    <rect width="900" height="220" fill="url(#ambientTeal)" />
-    <rect width="900" height="220" fill="url(#ambientAmber)" />
+    <!-- Deep obsidian / clean paper canvas -->
+    <rect width="900" height="210" fill="#F6F9FC" />
+    <rect width="900" height="210" fill="url(#observatoryGlow)" />
 
-    <!-- Razor-thin animated drafting scan line -->
-    <rect x="0" y="-2" width="900" height="1.2" fill="#0F766E" opacity="0">
-      <animate attributeName="y" values="-2;222" dur="6.2s" repeatCount="indefinite" calcMode="linear" />
-      <animate attributeName="opacity" values="0;0.24;0.24;0" keyTimes="0;0.06;0.94;1" dur="6.2s" repeatCount="indefinite" />
-    </rect>
-
-    <!-- 4 Architectural CAD Corner Brackets -->
-    <g fill="none" stroke="#0F766E" stroke-width="1.5" stroke-linecap="square" opacity="0">
-      <animate attributeName="opacity" from="0" to="0.92" dur="0.3s" fill="freeze" begin="0.05s" />
-      <path d="M 32 16 L 16 16 L 16 32" />
-      <path d="M 868 16 L 884 16 L 884 32" />
-      <path d="M 32 204 L 16 204 L 16 188" />
-      <path d="M 868 204 L 884 204 L 884 188" />
+    <!-- Signature Whisper-Quiet Bezier Data Stream Topography -->
+    <g fill="none" stroke-linecap="round">
+      <path id="streamPathA" d="M -10 184 C 165 148, 290 204, 460 198 C 635 192, 765 142, 910 172" stroke="rgba(15, 118, 110, 0.12)" stroke-width="1" />
+      <path id="streamPathB" d="M -10 56 C 185 26, 330 62, 495 34 C 670 6, 795 58, 910 38" stroke="rgba(15, 118, 110, 0.07)" stroke-width="0.9" />
+      <path d="M -10 198 C 200 174, 380 206, 560 196 C 730 186, 820 166, 910 184" stroke="rgba(15, 23, 42, 0.06)" stroke-width="0.8" stroke-dasharray="3 5" />
     </g>
 
-    <!-- Side vertical blueprint coordinates -->
-    <text x="28" y="110"
+    <!-- Two subtle telemetry micro-packets gliding quietly along the data streams -->
+    <circle r="2" fill="#0F766E" opacity="0.65">
+      <animateMotion dur="8.4s" repeatCount="indefinite" path="M -10 184 C 165 148, 290 204, 460 198 C 635 192, 765 142, 910 172" />
+      <animate attributeName="opacity" values="0;0.75;0.75;0" keyTimes="0;0.08;0.92;1" dur="8.4s" repeatCount="indefinite" />
+    </circle>
+    <circle r="1.6" fill="#0F766E" opacity="0.45">
+      <animateMotion dur="11.2s" begin="2.5s" repeatCount="indefinite" path="M -10 56 C 185 26, 330 62, 495 34 C 670 6, 795 58, 910 38" />
+      <animate attributeName="opacity" values="0;0.55;0.55;0" keyTimes="0;0.1;0.9;1" dur="11.2s" begin="2.5s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Precision '+' Corner Registration Crosshairs (Data Observatory Motif) -->
+    <g stroke="rgba(15, 118, 110, 0.50)" stroke-width="1.2" stroke-linecap="round" opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.35s" fill="freeze" begin="0.06s" />
+      <!-- Top-Left -->
+      <line x1="18" y1="22" x2="28" y2="22" />
+      <line x1="23" y1="17" x2="23" y2="27" />
+      <!-- Top-Right -->
+      <line x1="872" y1="22" x2="882" y2="22" />
+      <line x1="877" y1="17" x2="877" y2="27" />
+      <!-- Bottom-Left -->
+      <line x1="18" y1="188" x2="28" y2="188" />
+      <line x1="23" y1="183" x2="23" y2="193" />
+      <!-- Bottom-Right -->
+      <line x1="872" y1="188" x2="882" y2="188" />
+      <line x1="877" y1="183" x2="877" y2="193" />
+    </g>
+
+    <!-- Subtle horizontal corner telemetry metadata (distinct from vertical side rails) -->
+    <text x="38" y="25"
           font-family="'Cascadia Mono', 'JetBrains Mono', Consolas, monospace"
-          font-size="8" letter-spacing="1.6" fill="#94A3B8"
-          text-anchor="middle" transform="rotate(-90 28 110)">
-      HCMUTE · IT K24 · 2026
+          font-size="8.2" font-weight="500" letter-spacing="1.6" fill="#94A3B8"
+          opacity="0">
+      DATA · CLOUD · BACKEND
+      <animate attributeName="opacity" from="0" to="1" dur="0.4s" fill="freeze" begin="0.1s" />
     </text>
-    <text x="872" y="110"
+    <text x="862" y="25"
           font-family="'Cascadia Mono', 'JetBrains Mono', Consolas, monospace"
-          font-size="8" letter-spacing="1.6" fill="#94A3B8"
-          text-anchor="middle" transform="rotate(90 872 110)">
-      HO CHI MINH CITY · VN
+          font-size="8.2" font-weight="500" letter-spacing="1.6" fill="#94A3B8"
+          text-anchor="end" opacity="0">
+      HCMUTE · IT K24 · HCMC
+      <animate attributeName="opacity" from="0" to="1" dur="0.4s" fill="freeze" begin="0.1s" />
     </text>
 
-    <!-- Top availability eyebrow (centered optically on x=450) -->
+    <!-- Centered availability status pill -->
     <g opacity="0">
-      <animate attributeName="opacity" from="0" to="1" dur="0.4s" fill="freeze" begin="0.12s" />
-      <circle cx="305" cy="36" r="3" fill="#15803D">
-        <animate attributeName="opacity" values="0.38;1;0.38" dur="2.4s" repeatCount="indefinite" />
+      <animate attributeName="opacity" from="0" to="1" dur="0.4s" fill="freeze" begin="0.14s" />
+      <circle cx="305" cy="43" r="2.9" fill="#15803D">
+        <animate attributeName="opacity" values="0.38;1;0.38" dur="2.6s" repeatCount="indefinite" />
       </circle>
-      <text x="315" y="39.2"
+      <text x="315" y="46.2"
             font-family="'Cascadia Mono', 'JetBrains Mono', Consolas, monospace"
-            font-size="9.2" font-weight="600" letter-spacing="2.1" fill="#475569">
+            font-size="9.2" font-weight="600" letter-spacing="2.1" fill="#64748B">
         OPEN TO DATA ENGINEERING INTERNSHIPS
       </text>
     </g>
 
-    <!-- CAD Plotter Crosshair Sweeping Ahead of Stroke Wave -->
-    <g opacity="0">
-      <animate attributeName="opacity" values="0;0;0.75;0.75;0;0" keyTimes="0.0000;0.0229;0.0375;0.1625;0.1958;1.0000" dur="9.6s" repeatCount="indefinite" />
-      <rect x="253.3" y="48" width="1.2" height="50" fill="url(#guideGrad)">
-        <animate attributeName="x" values="253.3;253.3;646.7;646.7" keyTimes="0.0000;0.0260;0.1792;1.0000" calcMode="spline" keySplines="0 0 1 1;0.25 0.1 0.25 1;0 0 1 1" dur="9.6s" repeatCount="indefinite" />
-      </rect>
-      <rect x="250.3" y="51" width="7.2" height="1.1" fill="#B45309" opacity="0.85">
-        <animate attributeName="x" values="250.3;250.3;643.7;643.7" keyTimes="0.0000;0.0260;0.1792;1.0000" calcMode="spline" keySplines="0 0 1 1;0.25 0.1 0.25 1;0 0 1 1" dur="9.6s" repeatCount="indefinite" />
-      </rect>
-      <rect x="250.3" y="94" width="7.2" height="1.1" fill="#0F766E" opacity="0.85">
-        <animate attributeName="x" values="250.3;250.3;643.7;643.7" keyTimes="0.0000;0.0260;0.1792;1.0000" calcMode="spline" keySplines="0 0 1 1;0.25 0.1 0.25 1;0 0 1 1" dur="9.6s" repeatCount="indefinite" />
-      </rect>
-    </g>
-
-    <!-- Blueprint CAD Plotter Vector Typography: TRẦN NHƯ HƯNG -->
+    <!-- Wide Authoritative Vector Typography: TRẦN NHƯ HƯNG -->
     <g>
-      <path d="M275.06 92.00V65.93H280.14V92.00ZM267.27 68.48V63.60H287.93V68.48Z" pathLength="100" fill="#0F172A" fill-opacity="0" stroke="#0F766E" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="104" stroke-dashoffset="104" stroke-opacity="0">
-        <animate attributeName="stroke-dashoffset" values="104;104;0;0;104;104" keyTimes="0.0000;0.0271;0.0917;0.9708;0.9750;1.0000" calcMode="spline" keySplines="0 0 1 1;0.25 0.1 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" dur="9.6s" repeatCount="indefinite" />
-        <animate attributeName="stroke-opacity" values="0;0;0.95;0.95;0;0;0.55;0;0" keyTimes="0.0000;0.0271;0.0333;0.0875;0.1417;0.8906;0.9323;0.9708;1.0000" dur="9.6s" repeatCount="indefinite" />
-        <animate attributeName="fill-opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.0708;0.1146;0.8906;0.9323;1.0000" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1;0.4 0 0.2 1;0 0 1 1" dur="9.6s" repeatCount="indefinite" />
+      <path d="M280.40 74.63H273.11V95.50H267.34V74.63H260.08V69.94H280.40Z" pathLength="100" fill="#0F172A" fill-opacity="0" stroke="#0F766E" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="104" stroke-dashoffset="104" stroke-opacity="0">
+        <animate attributeName="stroke-dashoffset" values="104;104;0;0;104;104" keyTimes="0.0000;0.0234;0.0851;0.9766;0.9809;1.0000" calcMode="spline" keySplines="0 0 1 1;0.25 0.1 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" dur="9.4s" repeatCount="indefinite" />
+        <animate attributeName="stroke-opacity" values="0;0;0.92;0.92;0;0;0.45;0;0" keyTimes="0.0000;0.0234;0.0298;0.0809;0.1319;0.8989;0.9415;0.9766;1.0000" dur="9.4s" repeatCount="indefinite" />
+        <animate attributeName="fill-opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.0638;0.1085;0.8989;0.9415;1.0000" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1;0.4 0 0.2 1;0 0 1 1" dur="9.4s" repeatCount="indefinite" />
       </path>
-      <path d="M296.68 80.46V75.57H306.53Q307.87 75.57 308.69 74.60Q309.50 73.62 309.51 72.02Q309.51 70.42 308.70 69.44Q307.89 68.46 306.53 68.46H296.68V63.58H306.84Q309.23 63.58 311.01 64.63Q312.80 65.68 313.78 67.58Q314.77 69.48 314.77 72.02Q314.77 74.56 313.77 76.46Q312.78 78.36 311.00 79.41Q309.23 80.46 306.84 80.46ZM294.63 92.00V63.58H299.71V92.00ZM309.83 92.00 303.01 79.58 308.38 78.68 315.96 92.00Z" pathLength="100" fill="#0F172A" fill-opacity="0" stroke="#0F766E" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="104" stroke-dashoffset="104" stroke-opacity="0">
-        <animate attributeName="stroke-dashoffset" values="104;104;0;0;104;104" keyTimes="0.0000;0.0401;0.1047;0.9708;0.9750;1.0000" calcMode="spline" keySplines="0 0 1 1;0.25 0.1 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" dur="9.6s" repeatCount="indefinite" />
-        <animate attributeName="stroke-opacity" values="0;0;0.95;0.95;0;0;0.55;0;0" keyTimes="0.0000;0.0401;0.0464;0.1005;0.1547;0.8906;0.9323;0.9708;1.0000" dur="9.6s" repeatCount="indefinite" />
-        <animate attributeName="fill-opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.0839;0.1276;0.8906;0.9323;1.0000" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1;0.4 0 0.2 1;0 0 1 1" dur="9.6s" repeatCount="indefinite" />
+      <path d="M310.68 95.50H304.07L300.09 88.92Q299.65 88.18 299.24 87.59Q298.83 87.00 298.41 86.58Q297.99 86.16 297.54 85.94Q297.08 85.72 296.55 85.72H295.00V95.50H289.24V69.94H298.36Q307.67 69.94 307.67 76.89Q307.67 78.23 307.26 79.36Q306.85 80.49 306.10 81.40Q305.35 82.31 304.29 82.97Q303.23 83.63 301.93 84.00V84.08Q302.50 84.25 303.03 84.66Q303.57 85.06 304.07 85.59Q304.57 86.13 305.02 86.74Q305.48 87.36 305.85 87.94ZM295.00 74.26V81.37H297.49Q299.34 81.37 300.47 80.30Q301.61 79.21 301.61 77.61Q301.61 74.26 297.60 74.26Z" pathLength="100" fill="#0F172A" fill-opacity="0" stroke="#0F766E" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="104" stroke-dashoffset="104" stroke-opacity="0">
+        <animate attributeName="stroke-dashoffset" values="104;104;0;0;104;104" keyTimes="0.0000;0.0356;0.0973;0.9766;0.9809;1.0000" calcMode="spline" keySplines="0 0 1 1;0.25 0.1 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" dur="9.4s" repeatCount="indefinite" />
+        <animate attributeName="stroke-opacity" values="0;0;0.92;0.92;0;0;0.45;0;0" keyTimes="0.0000;0.0356;0.0420;0.0931;0.1441;0.8989;0.9415;0.9766;1.0000" dur="9.4s" repeatCount="indefinite" />
+        <animate attributeName="fill-opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.0761;0.1207;0.8989;0.9415;1.0000" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1;0.4 0 0.2 1;0 0 1 1" dur="9.4s" repeatCount="indefinite" />
       </path>
-      <path d="M322.17 92.00 332.95 63.60H336.35L347.13 92.00H341.66L334.65 71.90L327.64 92.00ZM327.31 87.11V82.23H342.25V87.11ZM334.59 53.84 341.35 59.07 338.40 61.69 334.59 58.76 330.78 61.69 327.84 59.07ZM339.55 55.63 333.83 51.22 337.15 47.76 342.70 52.55Z" pathLength="100" fill="#0F172A" fill-opacity="0" stroke="#0F766E" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="104" stroke-dashoffset="104" stroke-opacity="0">
-        <animate attributeName="stroke-dashoffset" values="104;104;0;0;104;104" keyTimes="0.0000;0.0531;0.1177;0.9708;0.9750;1.0000" calcMode="spline" keySplines="0 0 1 1;0.25 0.1 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" dur="9.6s" repeatCount="indefinite" />
-        <animate attributeName="stroke-opacity" values="0;0;0.95;0.95;0;0;0.55;0;0" keyTimes="0.0000;0.0531;0.0594;0.1135;0.1677;0.8906;0.9323;0.9708;1.0000" dur="9.6s" repeatCount="indefinite" />
-        <animate attributeName="fill-opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.0969;0.1406;0.8906;0.9323;1.0000" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1;0.4 0 0.2 1;0 0 1 1" dur="9.6s" repeatCount="indefinite" />
+      <path d="M340.94 95.50H334.67L332.85 89.81H323.76L321.96 95.50H315.72L325.03 69.94H331.85ZM331.53 85.39 328.79 76.80Q328.48 75.84 328.36 74.51H328.22Q328.13 75.63 327.77 76.73L324.99 85.39ZM323.74 64.86H320.23L315.53 60.48H320.52ZM334.47 67.55H330.89L328.38 65.11L325.67 67.55H322.09L326.15 63.12H330.41Z" pathLength="100" fill="#0F172A" fill-opacity="0" stroke="#0F766E" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="104" stroke-dashoffset="104" stroke-opacity="0">
+        <animate attributeName="stroke-dashoffset" values="104;104;0;0;104;104" keyTimes="0.0000;0.0479;0.1096;0.9766;0.9809;1.0000" calcMode="spline" keySplines="0 0 1 1;0.25 0.1 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" dur="9.4s" repeatCount="indefinite" />
+        <animate attributeName="stroke-opacity" values="0;0;0.92;0.92;0;0;0.45;0;0" keyTimes="0.0000;0.0479;0.0543;0.1053;0.1564;0.8989;0.9415;0.9766;1.0000" dur="9.4s" repeatCount="indefinite" />
+        <animate attributeName="fill-opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.0883;0.1330;0.8989;0.9415;1.0000" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1;0.4 0 0.2 1;0 0 1 1" dur="9.4s" repeatCount="indefinite" />
       </path>
-      <path d="M355.00 91.98V63.60H360.96L372.19 85.40L371.72 85.91V63.60H376.61V91.98H370.61L359.42 70.51L359.89 70.01V91.98Z" pathLength="100" fill="#0F172A" fill-opacity="0" stroke="#0F766E" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="104" stroke-dashoffset="104" stroke-opacity="0">
-        <animate attributeName="stroke-dashoffset" values="104;104;0;0;104;104" keyTimes="0.0000;0.0661;0.1307;0.9708;0.9750;1.0000" calcMode="spline" keySplines="0 0 1 1;0.25 0.1 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" dur="9.6s" repeatCount="indefinite" />
-        <animate attributeName="stroke-opacity" values="0;0;0.95;0.95;0;0;0.55;0;0" keyTimes="0.0000;0.0661;0.0724;0.1266;0.1807;0.8906;0.9323;0.9708;1.0000" dur="9.6s" repeatCount="indefinite" />
-        <animate attributeName="fill-opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.1099;0.1536;0.8906;0.9323;1.0000" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1;0.4 0 0.2 1;0 0 1 1" dur="9.6s" repeatCount="indefinite" />
+      <path d="M372.52 95.50H366.71L356.18 79.44Q355.25 78.03 354.90 77.32H354.82Q354.97 78.68 354.97 81.46V95.50H349.53V69.94H355.73L365.87 85.50Q366.57 86.55 367.16 87.59H367.23Q367.09 86.70 367.09 84.08V69.94H372.52Z" pathLength="100" fill="#0F172A" fill-opacity="0" stroke="#0F766E" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="104" stroke-dashoffset="104" stroke-opacity="0">
+        <animate attributeName="stroke-dashoffset" values="104;104;0;0;104;104" keyTimes="0.0000;0.0601;0.1218;0.9766;0.9809;1.0000" calcMode="spline" keySplines="0 0 1 1;0.25 0.1 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" dur="9.4s" repeatCount="indefinite" />
+        <animate attributeName="stroke-opacity" values="0;0;0.92;0.92;0;0;0.45;0;0" keyTimes="0.0000;0.0601;0.0665;0.1176;0.1686;0.8989;0.9415;0.9766;1.0000" dur="9.4s" repeatCount="indefinite" />
+        <animate attributeName="fill-opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.1005;0.1452;0.8989;0.9415;1.0000" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1;0.4 0 0.2 1;0 0 1 1" dur="9.4s" repeatCount="indefinite" />
       </path>
-      <path d="M403.21 91.98V63.60H409.17L420.40 85.40L419.93 85.91V63.60H424.81V91.98H418.82L407.63 70.51L408.09 70.01V91.98Z" pathLength="100" fill="#0F172A" fill-opacity="0" stroke="#0F766E" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="104" stroke-dashoffset="104" stroke-opacity="0">
-        <animate attributeName="stroke-dashoffset" values="104;104;0;0;104;104" keyTimes="0.0000;0.0792;0.1437;0.9708;0.9750;1.0000" calcMode="spline" keySplines="0 0 1 1;0.25 0.1 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" dur="9.6s" repeatCount="indefinite" />
-        <animate attributeName="stroke-opacity" values="0;0;0.95;0.95;0;0;0.55;0;0" keyTimes="0.0000;0.0792;0.0854;0.1396;0.1938;0.8906;0.9323;0.9708;1.0000" dur="9.6s" repeatCount="indefinite" />
-        <animate attributeName="fill-opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.1229;0.1667;0.8906;0.9323;1.0000" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1;0.4 0 0.2 1;0 0 1 1" dur="9.6s" repeatCount="indefinite" />
+      <path d="M422.76 95.50H416.95L406.42 79.44Q405.49 78.03 405.13 77.32H405.06Q405.20 78.68 405.20 81.46V95.50H399.77V69.94H405.97L416.11 85.50Q416.81 86.55 417.39 87.59H417.47Q417.32 86.70 417.32 84.08V69.94H422.76Z" pathLength="100" fill="#0F172A" fill-opacity="0" stroke="#0F766E" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="104" stroke-dashoffset="104" stroke-opacity="0">
+        <animate attributeName="stroke-dashoffset" values="104;104;0;0;104;104" keyTimes="0.0000;0.0723;0.1340;0.9766;0.9809;1.0000" calcMode="spline" keySplines="0 0 1 1;0.25 0.1 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" dur="9.4s" repeatCount="indefinite" />
+        <animate attributeName="stroke-opacity" values="0;0;0.92;0.92;0;0;0.45;0;0" keyTimes="0.0000;0.0723;0.0787;0.1298;0.1809;0.8989;0.9415;0.9766;1.0000" dur="9.4s" repeatCount="indefinite" />
+        <animate attributeName="fill-opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.1128;0.1574;0.8989;0.9415;1.0000" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1;0.4 0 0.2 1;0 0 1 1" dur="9.4s" repeatCount="indefinite" />
       </path>
-      <path d="M451.08 92.00V63.60H456.16V92.00ZM435.42 92.00V63.60H440.50V92.00ZM437.90 80.38V75.50H454.29V80.38Z" pathLength="100" fill="#0F172A" fill-opacity="0" stroke="#0F766E" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="104" stroke-dashoffset="104" stroke-opacity="0">
-        <animate attributeName="stroke-dashoffset" values="104;104;0;0;104;104" keyTimes="0.0000;0.0922;0.1568;0.9708;0.9750;1.0000" calcMode="spline" keySplines="0 0 1 1;0.25 0.1 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" dur="9.6s" repeatCount="indefinite" />
-        <animate attributeName="stroke-opacity" values="0;0;0.95;0.95;0;0;0.55;0;0" keyTimes="0.0000;0.0922;0.0984;0.1526;0.2068;0.8906;0.9323;0.9708;1.0000" dur="9.6s" repeatCount="indefinite" />
-        <animate attributeName="fill-opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.1359;0.1797;0.8906;0.9323;1.0000" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1;0.4 0 0.2 1;0 0 1 1" dur="9.6s" repeatCount="indefinite" />
+      <path d="M456.12 95.50H450.35V85.09H439.76V95.50H434.00V69.94H439.76V80.14H450.35V69.94H456.12Z" pathLength="100" fill="#0F172A" fill-opacity="0" stroke="#0F766E" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="104" stroke-dashoffset="104" stroke-opacity="0">
+        <animate attributeName="stroke-dashoffset" values="104;104;0;0;104;104" keyTimes="0.0000;0.0846;0.1463;0.9766;0.9809;1.0000" calcMode="spline" keySplines="0 0 1 1;0.25 0.1 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" dur="9.4s" repeatCount="indefinite" />
+        <animate attributeName="stroke-opacity" values="0;0;0.92;0.92;0;0;0.45;0;0" keyTimes="0.0000;0.0846;0.0910;0.1420;0.1931;0.8989;0.9415;0.9766;1.0000" dur="9.4s" repeatCount="indefinite" />
+        <animate attributeName="fill-opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.1250;0.1697;0.8989;0.9415;1.0000" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1;0.4 0 0.2 1;0 0 1 1" dur="9.4s" repeatCount="indefinite" />
       </path>
-      <path d="M476.65 92.29Q471.76 92.29 469.07 89.53Q466.38 86.77 466.38 81.73V63.60H471.46V81.86Q471.46 84.44 472.81 85.86Q474.17 87.27 476.65 87.27Q479.15 87.27 480.52 85.86Q481.89 84.44 481.89 81.86V63.60H486.96V81.73Q486.96 86.77 484.26 89.53Q481.57 92.29 476.65 92.29ZM486.91 66.26H482.60V63.60H485.10Q486.57 63.60 487.37 62.85Q488.17 62.09 488.17 60.73V59.46H492.67V61.12Q492.67 63.56 491.16 64.91Q489.66 66.26 486.91 66.26Z" pathLength="100" fill="#0F172A" fill-opacity="0" stroke="#0F766E" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="104" stroke-dashoffset="104" stroke-opacity="0">
-        <animate attributeName="stroke-dashoffset" values="104;104;0;0;104;104" keyTimes="0.0000;0.1052;0.1698;0.9708;0.9750;1.0000" calcMode="spline" keySplines="0 0 1 1;0.25 0.1 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" dur="9.6s" repeatCount="indefinite" />
-        <animate attributeName="stroke-opacity" values="0;0;0.95;0.95;0;0;0.55;0;0" keyTimes="0.0000;0.1052;0.1115;0.1656;0.2198;0.8906;0.9323;0.9708;1.0000" dur="9.6s" repeatCount="indefinite" />
-        <animate attributeName="fill-opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.1490;0.1927;0.8906;0.9323;1.0000" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1;0.4 0 0.2 1;0 0 1 1" dur="9.6s" repeatCount="indefinite" />
+      <path d="M488.20 72.53V84.43Q488.20 95.95 477.47 95.95Q467.06 95.95 467.06 84.70V69.94H472.84V84.77Q472.84 90.97 477.69 90.97Q482.45 90.97 482.45 84.98V69.94H487.81Q488.95 69.94 489.65 69.19Q490.36 68.45 490.36 67.32Q490.36 66.54 490.04 65.45H493.42Q493.76 66.47 493.76 67.57Q493.76 69.71 492.29 71.07Q490.82 72.42 488.20 72.53Z" pathLength="100" fill="#0F172A" fill-opacity="0" stroke="#0F766E" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="104" stroke-dashoffset="104" stroke-opacity="0">
+        <animate attributeName="stroke-dashoffset" values="104;104;0;0;104;104" keyTimes="0.0000;0.0968;0.1585;0.9766;0.9809;1.0000" calcMode="spline" keySplines="0 0 1 1;0.25 0.1 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" dur="9.4s" repeatCount="indefinite" />
+        <animate attributeName="stroke-opacity" values="0;0;0.92;0.92;0;0;0.45;0;0" keyTimes="0.0000;0.0968;0.1032;0.1543;0.2053;0.8989;0.9415;0.9766;1.0000" dur="9.4s" repeatCount="indefinite" />
+        <animate attributeName="fill-opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.1372;0.1819;0.8989;0.9415;1.0000" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1;0.4 0 0.2 1;0 0 1 1" dur="9.4s" repeatCount="indefinite" />
       </path>
-      <path d="M531.62 92.00V63.60H536.69V92.00ZM515.95 92.00V63.60H521.03V92.00ZM518.43 80.38V75.50H534.82V80.38Z" pathLength="100" fill="#0F172A" fill-opacity="0" stroke="#0F766E" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="104" stroke-dashoffset="104" stroke-opacity="0">
-        <animate attributeName="stroke-dashoffset" values="104;104;0;0;104;104" keyTimes="0.0000;0.1182;0.1828;0.9708;0.9750;1.0000" calcMode="spline" keySplines="0 0 1 1;0.25 0.1 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" dur="9.6s" repeatCount="indefinite" />
-        <animate attributeName="stroke-opacity" values="0;0;0.95;0.95;0;0;0.55;0;0" keyTimes="0.0000;0.1182;0.1245;0.1786;0.2328;0.8906;0.9323;0.9708;1.0000" dur="9.6s" repeatCount="indefinite" />
-        <animate attributeName="fill-opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.1620;0.2057;0.8906;0.9323;1.0000" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1;0.4 0 0.2 1;0 0 1 1" dur="9.6s" repeatCount="indefinite" />
+      <path d="M539.47 95.50H533.70V85.09H523.11V95.50H517.35V69.94H523.11V80.14H533.70V69.94H539.47Z" pathLength="100" fill="#0F172A" fill-opacity="0" stroke="#0F766E" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="104" stroke-dashoffset="104" stroke-opacity="0">
+        <animate attributeName="stroke-dashoffset" values="104;104;0;0;104;104" keyTimes="0.0000;0.1090;0.1707;0.9766;0.9809;1.0000" calcMode="spline" keySplines="0 0 1 1;0.25 0.1 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" dur="9.4s" repeatCount="indefinite" />
+        <animate attributeName="stroke-opacity" values="0;0;0.92;0.92;0;0;0.45;0;0" keyTimes="0.0000;0.1090;0.1154;0.1665;0.2176;0.8989;0.9415;0.9766;1.0000" dur="9.4s" repeatCount="indefinite" />
+        <animate attributeName="fill-opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.1495;0.1941;0.8989;0.9415;1.0000" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1;0.4 0 0.2 1;0 0 1 1" dur="9.4s" repeatCount="indefinite" />
       </path>
-      <path d="M557.18 92.29Q552.29 92.29 549.60 89.53Q546.91 86.77 546.91 81.73V63.60H551.99V81.86Q551.99 84.44 553.35 85.86Q554.71 87.27 557.18 87.27Q559.68 87.27 561.05 85.86Q562.42 84.44 562.42 81.86V63.60H567.50V81.73Q567.50 86.77 564.80 89.53Q562.10 92.29 557.18 92.29ZM567.44 66.26H563.14V63.60H565.64Q567.10 63.60 567.90 62.85Q568.70 62.09 568.70 60.73V59.46H573.20V61.12Q573.20 63.56 571.70 64.91Q570.19 66.26 567.44 66.26Z" pathLength="100" fill="#0F172A" fill-opacity="0" stroke="#0F766E" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="104" stroke-dashoffset="104" stroke-opacity="0">
-        <animate attributeName="stroke-dashoffset" values="104;104;0;0;104;104" keyTimes="0.0000;0.1313;0.1958;0.9708;0.9750;1.0000" calcMode="spline" keySplines="0 0 1 1;0.25 0.1 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" dur="9.6s" repeatCount="indefinite" />
-        <animate attributeName="stroke-opacity" values="0;0;0.95;0.95;0;0;0.55;0;0" keyTimes="0.0000;0.1313;0.1375;0.1917;0.2458;0.8906;0.9323;0.9708;1.0000" dur="9.6s" repeatCount="indefinite" />
-        <animate attributeName="fill-opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.1750;0.2188;0.8906;0.9323;1.0000" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1;0.4 0 0.2 1;0 0 1 1" dur="9.6s" repeatCount="indefinite" />
+      <path d="M571.55 72.53V84.43Q571.55 95.95 560.82 95.95Q550.41 95.95 550.41 84.70V69.94H556.19V84.77Q556.19 90.97 561.04 90.97Q565.80 90.97 565.80 84.98V69.94H571.16Q572.30 69.94 573.00 69.19Q573.71 68.45 573.71 67.32Q573.71 66.54 573.39 65.45H576.77Q577.11 66.47 577.11 67.57Q577.11 69.71 575.64 71.07Q574.17 72.42 571.55 72.53Z" pathLength="100" fill="#0F172A" fill-opacity="0" stroke="#0F766E" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="104" stroke-dashoffset="104" stroke-opacity="0">
+        <animate attributeName="stroke-dashoffset" values="104;104;0;0;104;104" keyTimes="0.0000;0.1213;0.1830;0.9766;0.9809;1.0000" calcMode="spline" keySplines="0 0 1 1;0.25 0.1 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" dur="9.4s" repeatCount="indefinite" />
+        <animate attributeName="stroke-opacity" values="0;0;0.92;0.92;0;0;0.45;0;0" keyTimes="0.0000;0.1213;0.1277;0.1787;0.2298;0.8989;0.9415;0.9766;1.0000" dur="9.4s" repeatCount="indefinite" />
+        <animate attributeName="fill-opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.1617;0.2064;0.8989;0.9415;1.0000" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1;0.4 0 0.2 1;0 0 1 1" dur="9.4s" repeatCount="indefinite" />
       </path>
-      <path d="M580.49 91.98V63.60H586.44L597.67 85.40L597.20 85.91V63.60H602.09V91.98H596.09L584.90 70.51L585.37 70.01V91.98Z" pathLength="100" fill="#0F172A" fill-opacity="0" stroke="#0F766E" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="104" stroke-dashoffset="104" stroke-opacity="0">
-        <animate attributeName="stroke-dashoffset" values="104;104;0;0;104;104" keyTimes="0.0000;0.1443;0.2089;0.9708;0.9750;1.0000" calcMode="spline" keySplines="0 0 1 1;0.25 0.1 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" dur="9.6s" repeatCount="indefinite" />
-        <animate attributeName="stroke-opacity" values="0;0;0.95;0.95;0;0;0.55;0;0" keyTimes="0.0000;0.1443;0.1505;0.2047;0.2589;0.8906;0.9323;0.9708;1.0000" dur="9.6s" repeatCount="indefinite" />
-        <animate attributeName="fill-opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.1880;0.2318;0.8906;0.9323;1.0000" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1;0.4 0 0.2 1;0 0 1 1" dur="9.6s" repeatCount="indefinite" />
+      <path d="M607.70 95.50H601.89L591.35 79.44Q590.43 78.03 590.07 77.32H590.00Q590.14 78.68 590.14 81.46V95.50H584.70V69.94H590.91L601.05 85.50Q601.74 86.55 602.33 87.59H602.40Q602.26 86.70 602.26 84.08V69.94H607.70Z" pathLength="100" fill="#0F172A" fill-opacity="0" stroke="#0F766E" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="104" stroke-dashoffset="104" stroke-opacity="0">
+        <animate attributeName="stroke-dashoffset" values="104;104;0;0;104;104" keyTimes="0.0000;0.1335;0.1952;0.9766;0.9809;1.0000" calcMode="spline" keySplines="0 0 1 1;0.25 0.1 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" dur="9.4s" repeatCount="indefinite" />
+        <animate attributeName="stroke-opacity" values="0;0;0.92;0.92;0;0;0.45;0;0" keyTimes="0.0000;0.1335;0.1399;0.1910;0.2420;0.8989;0.9415;0.9766;1.0000" dur="9.4s" repeatCount="indefinite" />
+        <animate attributeName="fill-opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.1739;0.2186;0.8989;0.9415;1.0000" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1;0.4 0 0.2 1;0 0 1 1" dur="9.4s" repeatCount="indefinite" />
       </path>
-      <path d="M622.89 76.24H632.73V81.67Q632.73 84.87 631.45 87.26Q630.17 89.66 627.88 90.97Q625.58 92.29 622.48 92.29Q619.36 92.29 617.02 91.05Q614.69 89.81 613.40 87.56Q612.11 85.30 612.11 82.29V73.91Q612.11 70.71 613.39 68.33Q614.67 65.95 616.96 64.63Q619.26 63.31 622.36 63.31Q624.92 63.31 627.03 64.36Q629.13 65.42 630.56 67.31Q631.99 69.21 632.50 71.75H627.01Q626.56 70.20 625.22 69.36Q623.88 68.52 622.36 68.52Q620.09 68.52 618.73 70.00Q617.36 71.49 617.36 73.91V82.29Q617.36 84.46 618.76 85.77Q620.17 87.08 622.47 87.08Q624.74 87.08 626.11 85.67Q627.48 84.26 627.48 81.75V81.12H622.89Z" pathLength="100" fill="#0F172A" fill-opacity="0" stroke="#0F766E" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="104" stroke-dashoffset="104" stroke-opacity="0">
-        <animate attributeName="stroke-dashoffset" values="104;104;0;0;104;104" keyTimes="0.0000;0.1573;0.2219;0.9708;0.9750;1.0000" calcMode="spline" keySplines="0 0 1 1;0.25 0.1 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" dur="9.6s" repeatCount="indefinite" />
-        <animate attributeName="stroke-opacity" values="0;0;0.95;0.95;0;0;0.55;0;0" keyTimes="0.0000;0.1573;0.1635;0.2177;0.2719;0.8906;0.9323;0.9708;1.0000" dur="9.6s" repeatCount="indefinite" />
-        <animate attributeName="fill-opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.2010;0.2448;0.8906;0.9323;1.0000" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1;0.4 0 0.2 1;0 0 1 1" dur="9.6s" repeatCount="indefinite" />
+      <path d="M639.92 93.79Q636.18 95.95 630.61 95.95Q624.45 95.95 620.89 92.53Q617.34 89.12 617.34 83.13Q617.34 77.11 621.22 73.31Q625.11 69.52 631.56 69.52Q635.62 69.52 638.72 70.64V76.04Q635.77 74.33 631.49 74.33Q627.91 74.33 625.65 76.65Q623.40 78.98 623.40 82.86Q623.40 86.80 625.42 88.96Q627.44 91.12 630.88 91.12Q632.95 91.12 634.16 90.53V85.54H629.05V80.94H639.92Z" pathLength="100" fill="#0F172A" fill-opacity="0" stroke="#0F766E" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="104" stroke-dashoffset="104" stroke-opacity="0">
+        <animate attributeName="stroke-dashoffset" values="104;104;0;0;104;104" keyTimes="0.0000;0.1457;0.2074;0.9766;0.9809;1.0000" calcMode="spline" keySplines="0 0 1 1;0.25 0.1 0.25 1;0 0 1 1;0 0 1 1;0 0 1 1" dur="9.4s" repeatCount="indefinite" />
+        <animate attributeName="stroke-opacity" values="0;0;0.92;0.92;0;0;0.45;0;0" keyTimes="0.0000;0.1457;0.1521;0.2032;0.2543;0.8989;0.9415;0.9766;1.0000" dur="9.4s" repeatCount="indefinite" />
+        <animate attributeName="fill-opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.1862;0.2309;0.8989;0.9415;1.0000" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1;0.4 0 0.2 1;0 0 1 1" dur="9.4s" repeatCount="indefinite" />
       </path>
     </g>
 
-    <!-- Center-outward Teal -> Amber architectural rule -->
-    <rect x="450" y="104" width="0" height="1.5" fill="url(#ruleGrad)">
-      <animate attributeName="width" values="0;0;411.5;411.5;0;0" keyTimes="0.0000;0.1542;0.2240;0.8958;0.9479;1.0000" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1;0.4 0 0.2 1;0 0 1 1" dur="9.6s" repeatCount="indefinite" />
-      <animate attributeName="x" values="450;450;244.2;244.2;450;450" keyTimes="0.0000;0.1542;0.2240;0.8958;0.9479;1.0000" calcMode="spline" keySplines="0 0 1 1;0.22 1 0.36 1;0 0 1 1;0.4 0 0.2 1;0 0 1 1" dur="9.6s" repeatCount="indefinite" />
-    </rect>
+    <!-- Signature Data Bus Hairline with Diamond Endpoints & Gliding Signal Pulse -->
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.45s" fill="freeze" begin="0.35s" />
+      <line x1="246.1" y1="112.0" x2="653.9" y2="112.0" stroke="rgba(15, 118, 110, 0.32)" stroke-width="1" />
+      <!-- Gliding luminous Teal telemetry pulse along the divider -->
+      <g clip-path="url(#railClip)">
+        <rect x="136.1" y="111.25" width="110" height="1.5" fill="url(#pulseBeam)">
+          <animate attributeName="x" values="136.1;673.9" dur="3.6s" repeatCount="indefinite" calcMode="spline" keySplines="0.35 0 0.25 1" />
+        </rect>
+      </g>
+      <!-- Left & Right precision diamond nodes -->
+      <polygon points="246.1,109.0 249.1,112.0 246.1,115.0 243.1,112.0" fill="#0F766E" opacity="0.85" />
+      <polygon points="653.9,109.0 656.9,112.0 653.9,115.0 650.9,112.0" fill="#0F766E" opacity="0.85" />
+    </g>
 
     <!-- Role subtitle -->
-    <text x="450" y="126"
+    <text x="450" y="136"
           font-family="'Cascadia Mono', 'JetBrains Mono', Consolas, monospace"
-          font-size="10.8" font-weight="700" letter-spacing="2.3" fill="#0F766E"
+          font-size="11" font-weight="600" letter-spacing="2.4" fill="#0F766E"
           text-anchor="middle" opacity="0">
       ASPIRING DATA ENGINEER  ·  CLOUD &amp; BACKEND SYSTEMS
-      <animate attributeName="opacity" from="0" to="1" dur="0.45s" fill="freeze" begin="0.40s" />
+      <animate attributeName="opacity" from="0" to="1" dur="0.45s" fill="freeze" begin="0.45s" />
     </text>
 
-    <!-- Core tech stack line -->
-    <text x="450" y="146"
+    <!-- Clean core stack line -->
+    <text x="450" y="159"
           font-family="'Cascadia Mono', 'JetBrains Mono', Consolas, monospace"
-          font-size="9.6" font-weight="500" letter-spacing="1.25" fill="#475569"
+          font-size="10" font-weight="500" letter-spacing="1.35" fill="#334155"
           text-anchor="middle" opacity="0">
       PYTHON <tspan fill="#0F766E">·</tspan> SQL <tspan fill="#0F766E">·</tspan> JAVA <tspan fill="#0F766E">·</tspan> AWS (SQS · LAMBDA · RDS · S3) <tspan fill="#0F766E">·</tspan> FASTAPI <tspan fill="#0F766E">·</tspan> DOCKER
-      <animate attributeName="opacity" from="0" to="1" dur="0.45s" fill="freeze" begin="0.62s" />
+      <animate attributeName="opacity" from="0" to="1" dur="0.45s" fill="freeze" begin="0.68s" />
     </text>
 
-    <!-- Signature Live Animated Data Pipeline Bus (AWS Reference Architecture) -->
-    <g opacity="0">
-      <animate attributeName="opacity" from="0" to="1" dur="0.5s" fill="freeze" begin="0.80s" />
+    <!-- Grounded engineering metrics line -->
+    <text x="450" y="181"
+          font-family="'Cascadia Mono', 'JetBrains Mono', Consolas, monospace"
+          font-size="9.4" letter-spacing="1" fill="#64748B"
+          text-anchor="middle" opacity="0">
+      6 AWS Services Orchestrated  ·  Event-Driven Architecture  ·  18 AI Algorithms
+      <animate attributeName="opacity" from="0" to="1" dur="0.45s" fill="freeze" begin="0.90s" />
+    </text>
 
-      <!-- Bus connector rails -->
-      <line x1="242" y1="181" x2="288" y2="181" stroke="rgba(15, 23, 42, 0.20)" stroke-width="1.3" stroke-dasharray="3 3" marker-end="url(#busArrow)" />
-      <line x1="426" y1="181" x2="472" y2="181" stroke="rgba(15, 23, 42, 0.20)" stroke-width="1.3" stroke-dasharray="3 3" marker-end="url(#busArrow)" />
-      <line x1="610" y1="181" x2="656" y2="181" stroke="rgba(15, 23, 42, 0.20)" stroke-width="1.3" stroke-dasharray="3 3" marker-end="url(#busArrow)" />
-
-      <!-- Live data packet #1: FastAPI -> SQS (Signal Teal) -->
-      <circle cx="244" cy="181" r="3.2" fill="#0F766E" opacity="0">
-        <animate attributeName="cx" values="244;244;286;286" keyTimes="0;0.14;0.27;1" dur="4.8s" repeatCount="indefinite" />
-        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.13;0.16;0.25;0.28;1" dur="4.8s" repeatCount="indefinite" />
-      </circle>
-
-      <!-- Live data packet #2: SQS -> Lambda (Signal Teal) -->
-      <circle cx="428" cy="181" r="3.2" fill="#0F766E" opacity="0">
-        <animate attributeName="cx" values="428;428;470;470" keyTimes="0;0.39;0.52;1" dur="4.8s" repeatCount="indefinite" />
-        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.38;0.41;0.50;0.53;1" dur="4.8s" repeatCount="indefinite" />
-      </circle>
-
-      <!-- Live data packet #3: Lambda SHA-256 -> RDS/S3 (Telemetry Amber verified payload!) -->
-      <circle cx="612" cy="181" r="3.2" fill="#B45309" opacity="0">
-        <animate attributeName="cx" values="612;612;654;654" keyTimes="0;0.64;0.77;1" dur="4.8s" repeatCount="indefinite" />
-        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.63;0.66;0.75;0.78;1" dur="4.8s" repeatCount="indefinite" />
-      </circle>
-
-      <!-- Station 01: FASTAPI -->
-      <rect x="106" y="165" width="136" height="32" rx="6" fill="#FFFFFF" stroke="rgba(15, 23, 42, 0.16)" stroke-width="1" />
-      <rect x="106" y="165" width="136" height="32" rx="6" fill="none" stroke="#0F766E" stroke-width="1.25" opacity="0">
-        <animate attributeName="opacity" values="0.9;1;1;0;0" keyTimes="0;0.0500;0.2000;0.2800;1" dur="4.8s" repeatCount="indefinite" />
-      </rect>
-      <circle cx="119" cy="181" r="2.7" fill="#0F766E" opacity="0.35">
-        <animate attributeName="opacity" values="1;1;1;0.35;0.35" keyTimes="0;0.0500;0.2000;0.2800;1" dur="4.8s" repeatCount="indefinite" />
-      </circle>
-      <text x="129" y="178.5" font-family="'Cascadia Mono', 'JetBrains Mono', Consolas, monospace" font-size="8.6" font-weight="700" letter-spacing="0.8" fill="#0F172A">FASTAPI</text>
-      <text x="129" y="190.5" font-family="'Cascadia Mono', 'JetBrains Mono', Consolas, monospace" font-size="7.2" font-weight="600" letter-spacing="1.1" fill="#64748B">01 · INGEST</text>
-      <!-- Station 02: AWS SQS -->
-      <rect x="290" y="165" width="136" height="32" rx="6" fill="#FFFFFF" stroke="rgba(15, 23, 42, 0.16)" stroke-width="1" />
-      <rect x="290" y="165" width="136" height="32" rx="6" fill="none" stroke="#0F766E" stroke-width="1.25" opacity="0">
-        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.2400;0.3000;0.4500;0.5300;1" dur="4.8s" repeatCount="indefinite" />
-      </rect>
-      <circle cx="303" cy="181" r="2.7" fill="#0F766E" opacity="0.35">
-        <animate attributeName="opacity" values="0.35;0.35;1;1;0.35;0.35" keyTimes="0;0.2400;0.3000;0.4500;0.5300;1" dur="4.8s" repeatCount="indefinite" />
-      </circle>
-      <text x="313" y="178.5" font-family="'Cascadia Mono', 'JetBrains Mono', Consolas, monospace" font-size="8.6" font-weight="700" letter-spacing="0.8" fill="#0F172A">AWS SQS</text>
-      <text x="313" y="190.5" font-family="'Cascadia Mono', 'JetBrains Mono', Consolas, monospace" font-size="7.2" font-weight="600" letter-spacing="1.1" fill="#64748B">02 · QUEUE</text>
-      <!-- Station 03: LAMBDA -->
-      <rect x="474" y="165" width="136" height="32" rx="6" fill="#FFFFFF" stroke="rgba(15, 23, 42, 0.16)" stroke-width="1" />
-      <rect x="474" y="165" width="136" height="32" rx="6" fill="none" stroke="#B45309" stroke-width="1.25" opacity="0">
-        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.4900;0.5500;0.7000;0.7800;1" dur="4.8s" repeatCount="indefinite" />
-      </rect>
-      <circle cx="487" cy="181" r="2.7" fill="#B45309" opacity="0.35">
-        <animate attributeName="opacity" values="0.35;0.35;1;1;0.35;0.35" keyTimes="0;0.4900;0.5500;0.7000;0.7800;1" dur="4.8s" repeatCount="indefinite" />
-      </circle>
-      <text x="497" y="178.5" font-family="'Cascadia Mono', 'JetBrains Mono', Consolas, monospace" font-size="8.6" font-weight="700" letter-spacing="0.8" fill="#0F172A">LAMBDA</text>
-      <text x="497" y="190.5" font-family="'Cascadia Mono', 'JetBrains Mono', Consolas, monospace" font-size="7.2" font-weight="600" letter-spacing="1.1" fill="#64748B">03 · SHA-256</text>
-      <!-- Station 04: RDS · S3 -->
-      <rect x="658" y="165" width="136" height="32" rx="6" fill="#FFFFFF" stroke="rgba(15, 23, 42, 0.16)" stroke-width="1" />
-      <rect x="658" y="165" width="136" height="32" rx="6" fill="none" stroke="#0F766E" stroke-width="1.25" opacity="0">
-        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.7400;0.8000;0.9400;1.0000;1" dur="4.8s" repeatCount="indefinite" />
-      </rect>
-      <circle cx="671" cy="181" r="2.7" fill="#0F766E" opacity="0.35">
-        <animate attributeName="opacity" values="0.35;0.35;1;1;0.35;0.35" keyTimes="0;0.7400;0.8000;0.9400;1.0000;1" dur="4.8s" repeatCount="indefinite" />
-      </circle>
-      <text x="681" y="178.5" font-family="'Cascadia Mono', 'JetBrains Mono', Consolas, monospace" font-size="8.6" font-weight="700" letter-spacing="0.8" fill="#0F172A">RDS · S3</text>
-      <text x="681" y="190.5" font-family="'Cascadia Mono', 'JetBrains Mono', Consolas, monospace" font-size="7.2" font-weight="600" letter-spacing="1.1" fill="#64748B">04 · STORE</text>
-    </g>
-
-    <!-- Crisp outer architectural hairline frame -->
-    <rect x="0.5" y="0.5" width="899" height="219" rx="12" fill="none" stroke="rgba(15, 23, 42, 0.13)" stroke-width="1" />
+    <!-- Crisp outer hairline border -->
+    <rect x="0.5" y="0.5" width="899" height="209" rx="10" fill="none" stroke="rgba(15, 23, 42, 0.11)" stroke-width="1" />
   </g>
 </svg>
