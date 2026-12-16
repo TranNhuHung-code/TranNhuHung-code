@@ -8,11 +8,10 @@
   <br /><br />
 
   <!-- Quick Links -->
-  <!-- UNCOMMENT PORTFOLIO BADGE ONCE DEPLOYED TO VERCEL OR CUSTOM DOMAIN
-  <a href="https://YOUR-DOMAIN.id.vn">
+  <a href="https://trannhuhung-portfolio.vercel.app">
     <img src="https://img.shields.io/badge/Portfolio-Live_Site-2DD4BF?style=flat-square&logo=vercel&logoColor=042F2E&labelColor=0F141B" alt="Portfolio" />
   </a>
-  -->
+
   <a href="mailto:hungnhu3103.work@gmail.com">
     <img src="https://img.shields.io/badge/Email-hungnhu3103.work%40gmail.com-0F766E?style=flat-square&logo=gmail&logoColor=FFFFFF&labelColor=0F141B" alt="Email" />
   </a>
@@ -20,7 +19,7 @@
   <a href="https://linkedin.com/in/YOUR-HANDLE">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=FFFFFF&labelColor=0F141B" alt="LinkedIn" />
   </a>
-  <a href="https://https://trannhuhung-portfolio.vercel.app/resume.pdf">
+  <a href="https://YOUR-DOMAIN.id.vn/resume.pdf">
     <img src="https://img.shields.io/badge/Resume-PDF-1E293B?style=flat-square&logo=readthedocs&logoColor=2DD4BF&labelColor=0F141B" alt="Resume PDF" />
   </a>
   -->
